@@ -1,0 +1,6 @@
+# Local-only folders that must not be uploaded on `vercel deploy`.
+.claude
+node_modules
+.next
+.env*
+coverage

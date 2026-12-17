@@ -1,0 +1,45 @@
+Usability Test Plan: New Account Application
+
+Research goal
+Understand where applicants get stuck when opening a new account online, from starting the application through knowing what happens after they submit.
+
+Hypotheses
+H1. Applicants struggle to find the next step because navigation between application screens is unclear.
+H2. Applicants lose confidence during ID upload because the system gives no confirmation that the upload succeeded.
+H3. After submitting, applicants don't know what happens next because there is no status or next-steps messaging.
+
+Participants
+3 participants who have applied for a financial account online in the last 12 months.
+
+Tasks
+Participants will be asked to complete the following tasks in order, grouped by journey phase.
+
+Phase: Pre-submission
+
+1. Open account
+   Starting from the home page, begin a new account application.
+   Success: participant reaches the first application form without help.
+
+2. Fill personal details
+   Enter name, date of birth, and address, then continue to the next screen.
+   Success: participant finds and uses the "Continue" button without backtracking.
+
+3. Upload ID
+   Upload a photo of a government-issued ID.
+   Success: participant uploads the file and states confidently that it went through.
+
+Phase: Submission
+
+4. Submit application
+   Review the entered details and submit the application.
+   Success: participant submits without errors.
+
+Phase: Post-submission
+
+5. Check application status
+   After submitting, find out what happens next and when to expect a decision.
+   Success: participant can describe the next step and expected timeline.
+
+Post-task measures
+- Single Ease Question (SEQ, 1-7) after each task
+- System Usability Scale (SUS) questionnaire at the end of the session

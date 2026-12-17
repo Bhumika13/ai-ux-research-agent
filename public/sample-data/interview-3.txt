@@ -1,0 +1,36 @@
+Interviewer: Tell me about the document upload step.
+Participant: I uploaded my passport photo but the page just sat there. No progress bar, no loading spinner, nothing. I clicked upload three more times just in case.
+Interviewer: Did that cause any issues?
+Participant: I ended up with duplicate uploads and had to email support to fix it.
+Interviewer: On a scale of 1, very difficult, to 7, very easy, how easy was uploading your ID?
+Participant: 1. I couldn't have done it without support.
+Interviewer: How about the steps before that, opening the account and filling in your details?
+Participant: Those were fine. Opening the account was a 7, really obvious. The details form I'd give a 5.
+Interviewer: And submitting the application once support had cleared the duplicates?
+Participant: That part I did myself, no problems. Reviewed it and submitted. 6.
+Interviewer: Could you tell what happens after you submit?
+Participant: Eventually, yes. I found it myself in the end: a line in the confirmation email saying "we'll be in touch in 3-5 days". So I know I'll hear back within the week.
+Interviewer: How easy was finding that out, 1 to 7?
+Participant: 3.
+Interviewer: What would have helped?
+Participant: Just some kind of status message — "Uploading... Done!" — anything really. And a clear next step after submitting the whole application.
+Interviewer: To finish, I'll read 10 statements. Answer each from 1, strongly disagree, to 5, strongly agree. One: I think that I would like to use this system frequently.
+Participant: 3.
+Interviewer: Two: I found the system unnecessarily complex.
+Participant: 3.
+Interviewer: Three: I thought the system was easy to use.
+Participant: 3.
+Interviewer: Four: I think that I would need the support of a technical person to be able to use this system.
+Participant: 3.
+Interviewer: Five: I found the various functions in this system were well integrated.
+Participant: 2.
+Interviewer: Six: I thought there was too much inconsistency in this system.
+Participant: 4.
+Interviewer: Seven: I would imagine that most people would learn to use this system very quickly.
+Participant: 3.
+Interviewer: Eight: I found the system very cumbersome to use.
+Participant: 3.
+Interviewer: Nine: I felt very confident using the system.
+Participant: 2.
+Interviewer: Ten: I needed to learn a lot of things before I could get going with this system.
+Participant: 2.

@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f5f7fa;
+  --foreground: #16213e;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  --color-canvas: #f5f7fa;
+  --color-navy-950: #16213e;
+  --color-navy-800: #22345c;
+  --color-navy-600: #3a4f7a;
+  --color-navy-300: #8f9dc2;
+  --color-orange: #f0994a;
+  --color-orange-soft: #fdecd9;
+  --color-mint: #7fe0c9;
+  --color-mint-soft: #e3fbf4;
+  --color-blue: #4a7de0;
+  --color-blue-dark: #3a63b8;
+  --color-blue-soft: #e7edfb;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+@media print {
+  @page {
+    margin: 16mm;
+  }
+
+  body * {
+    visibility: hidden !important;
+  }
+
+  .print-report,
+  .print-report * {
+    visibility: visible !important;
+  }
+
+  .print-report {
+    position: absolute !important;
+    inset: 0 auto auto 0;
+    width: 100%;
+    margin: 0 !important;
+    border: 0 !important;
+    padding: 0 !important;
+    background: white !important;
+    box-shadow: none !important;
+  }
+
+  .report-actions {
+    display: none !important;
+  }
+
+  .print-report a {
+    color: inherit !important;
+    text-decoration: none !important;
+  }
+
+  .print-report {
+    color: #16213e !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .print-report li,
+  .print-report tr,
+  .print-report .issue-report-card,
+  .print-report blockquote {
+    break-inside: avoid;
+  }
+}

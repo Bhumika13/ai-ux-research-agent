@@ -1,0 +1,34 @@
+Interviewer: Can you walk me through your experience applying for a new account?
+Participant: Starting the application was fine, the "Open an account" button is right on the home page. Honestly, the hardest part was figuring out where to click next. The steps weren't laid out clearly, so I kept going back and forth between screens trying to find the "continue" button.
+Interviewer: On a scale of 1, very difficult, to 7, very easy, how easy was opening the account?
+Participant: 6.
+Interviewer: And filling in your personal details?
+Participant: 3. I did get through it, but only after a lot of back and forth.
+Interviewer: What about uploading your ID?
+Participant: I uploaded my ID but there was no confirmation it went through. I refreshed the page twice because I thought it had failed. I still don't know if it worked.
+Interviewer: How easy was uploading your ID, 1 to 7?
+Participant: 2.
+Interviewer: How did you feel after submitting the application?
+Participant: Submitting itself was easy, I'd give that a 6. But afterwards I was relieved, and also confused. I had no idea what happens next — do I wait for an email? Call someone? There was nothing telling me the status. I couldn't find it anywhere.
+Interviewer: How easy was finding out the status of your application, 1 to 7?
+Participant: 1.
+Interviewer: To finish, I'll read 10 statements. Answer each from 1, strongly disagree, to 5, strongly agree. One: I think that I would like to use this system frequently.
+Participant: 3.
+Interviewer: Two: I found the system unnecessarily complex.
+Participant: 3.
+Interviewer: Three: I thought the system was easy to use.
+Participant: 3.
+Interviewer: Four: I think that I would need the support of a technical person to be able to use this system.
+Participant: 2.
+Interviewer: Five: I found the various functions in this system were well integrated.
+Participant: 3.
+Interviewer: Six: I thought there was too much inconsistency in this system.
+Participant: 2.
+Interviewer: Seven: I would imagine that most people would learn to use this system very quickly.
+Participant: 4.
+Interviewer: Eight: I found the system very cumbersome to use.
+Participant: 3.
+Interviewer: Nine: I felt very confident using the system.
+Participant: 3.
+Interviewer: Ten: I needed to learn a lot of things before I could get going with this system.
+Participant: 2.

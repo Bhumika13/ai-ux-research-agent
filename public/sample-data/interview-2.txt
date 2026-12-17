@@ -1,0 +1,40 @@
+Interviewer: What was confusing about the onboarding process?
+Participant: There were too many steps crammed into one page. I didn't know if I was almost done or just getting started.
+Interviewer: Did you use the mobile site or desktop?
+Participant: Mobile. The menu was hidden behind an icon I didn't notice for a while, so it took me ages to even find where to open an account. I did find it on my own in the end and started the application.
+Interviewer: On a scale of 1, very difficult, to 7, very easy, how easy was opening the account?
+Participant: 3.
+Interviewer: And filling in your personal details on that long page?
+Participant: 2. It was a slog, but I filled everything in and got to the next screen myself.
+Interviewer: How did uploading your ID go?
+Participant: It worked first time, the camera option on my phone was handy.
+Interviewer: How easy was uploading your ID, 1 to 7?
+Participant: 5.
+Interviewer: After you finished, what happened?
+Participant: Nothing, really. No confirmation screen, no email right away. I wasn't sure if my application actually went through. I tapped submit twice to be safe. Later I got a reference number by email, so it did go through.
+Interviewer: How easy was submitting the application, 1 to 7?
+Participant: 3.
+Interviewer: And could you find out the status of your application afterwards?
+Participant: No. I looked in the menu and my account page and there was nothing. I gave up.
+Interviewer: How easy was that, 1 to 7?
+Participant: 1.
+Interviewer: To finish, I'll read 10 statements. Answer each from 1, strongly disagree, to 5, strongly agree. One: I think that I would like to use this system frequently.
+Participant: 2.
+Interviewer: Two: I found the system unnecessarily complex.
+Participant: 4.
+Interviewer: Three: I thought the system was easy to use.
+Participant: 2.
+Interviewer: Four: I think that I would need the support of a technical person to be able to use this system.
+Participant: 2.
+Interviewer: Five: I found the various functions in this system were well integrated.
+Participant: 3.
+Interviewer: Six: I thought there was too much inconsistency in this system.
+Participant: 3.
+Interviewer: Seven: I would imagine that most people would learn to use this system very quickly.
+Participant: 3.
+Interviewer: Eight: I found the system very cumbersome to use.
+Participant: 4.
+Interviewer: Nine: I felt very confident using the system.
+Participant: 2.
+Interviewer: Ten: I needed to learn a lot of things before I could get going with this system.
+Participant: 3.

@@ -1,0 +1,41 @@
+Moderator: Welcome. You'll be opening a new account on your phone. After each task, rate how easy it was from 1, very difficult, to 7, very easy. First, from the home page, start a new account application.
+Participant: I don't see it... is it in this menu icon? Yes, there — "Open account". Took me a second.
+Moderator: How easy, 1 to 7?
+Participant: 5.
+Moderator: Now fill in your personal details and continue.
+Participant: It's a really long page on mobile. Okay, filled in. Continue is way at the bottom, found it.
+Moderator: Rating?
+Participant: 3, too much on one page.
+Moderator: Upload a photo of your ID.
+Participant: Uploading... the screen is just frozen. I'll tap upload again. And again. Now it shows three files? I can't delete the extras. I'm stuck — can you help?
+Moderator: Let's move on. How easy was that?
+Participant: 1. Really frustrating.
+Moderator: Review and submit your application.
+Participant: There's an error, something about duplicate documents. I had to ask for help to clear it, then submitted.
+Moderator: How easy, 1 to 7?
+Participant: 2.
+Moderator: Finally, find out what happens next with your application.
+Participant: Thank you page, no details. Nothing in my account either. No idea.
+Moderator: Rating?
+Participant: 1.
+Moderator: Now 10 quick statements, 1 strongly disagree to 5 strongly agree. One: I think that I would like to use this system frequently.
+Participant: 2.
+Moderator: Two: I found the system unnecessarily complex.
+Participant: 4.
+Moderator: Three: I thought the system was easy to use.
+Participant: 2.
+Moderator: Four: I think that I would need the support of a technical person to be able to use this system.
+Participant: 3.
+Moderator: Five: I found the various functions in this system were well integrated.
+Participant: 3.
+Moderator: Six: I thought there was too much inconsistency in this system.
+Participant: 4.
+Moderator: Seven: I would imagine that most people would learn to use this system very quickly.
+Participant: 2.
+Moderator: Eight: I found the system very cumbersome to use.
+Participant: 4.
+Moderator: Nine: I felt very confident using the system.
+Participant: 2.
+Moderator: Ten: I needed to learn a lot of things before I could get going with this system.
+Participant: 4.
+Moderator: Great, we're done. Thanks so much.

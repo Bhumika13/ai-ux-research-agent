@@ -1,0 +1,41 @@
+Moderator: Thanks for joining. Today you'll try to open a new account. After each task I'll ask you to rate how easy it was from 1, very difficult, to 7, very easy. First task: starting from the home page, begin a new account application.
+Participant: Okay, "Open an account" is right there at the top. Clicked it, and I'm on the first form.
+Moderator: On a scale of 1 to 7, how easy was that?
+Participant: That was easy. 7.
+Moderator: Next, fill in your personal details and continue to the next screen.
+Participant: Name, date of birth, address... done. Now where's continue? I scrolled down, nothing. Oh, it's off to the right, kind of grey. I went back once because I thought I'd missed a field.
+Moderator: How easy was that one, 1 to 7?
+Participant: A 4. The form was fine, finding continue wasn't.
+Moderator: Now upload a photo of your ID.
+Participant: Choose file, picked the photo... and it just went back to the same screen. Did it work? There's no tick or anything. I'll refresh. Still nothing. I guess it worked? I'm honestly not sure.
+Moderator: How easy was that, 1 to 7?
+Participant: 2. I have no idea if it went through.
+Moderator: Please review your details and submit the application.
+Participant: Review page looks right. Submit. Okay, it says submitted.
+Moderator: Rating?
+Participant: 6, that part was straightforward.
+Moderator: Last task: find out what happens next and when you'll hear back.
+Participant: Hmm. The confirmation page just says thank you. Nothing about timing. I checked the menu, my account page... I can't find anything. I'd probably call them. I give up on this one.
+Moderator: How easy, 1 to 7?
+Participant: 1. Couldn't find it at all.
+Moderator: To finish, I'll read 10 statements. Answer each from 1, strongly disagree, to 5, strongly agree. One: I think that I would like to use this system frequently.
+Participant: 4.
+Moderator: Two: I found the system unnecessarily complex.
+Participant: 2.
+Moderator: Three: I thought the system was easy to use.
+Participant: 3.
+Moderator: Four: I think that I would need the support of a technical person to be able to use this system.
+Participant: 2.
+Moderator: Five: I found the various functions in this system were well integrated.
+Participant: 4.
+Moderator: Six: I thought there was too much inconsistency in this system.
+Participant: 1.
+Moderator: Seven: I would imagine that most people would learn to use this system very quickly.
+Participant: 3.
+Moderator: Eight: I found the system very cumbersome to use.
+Participant: 3.
+Moderator: Nine: I felt very confident using the system.
+Participant: 4.
+Moderator: Ten: I needed to learn a lot of things before I could get going with this system.
+Participant: 2.
+Moderator: That's everything. Thank you!
