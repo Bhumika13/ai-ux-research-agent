@@ -2,8 +2,6 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  output: "standalone",
-
   // Keep ffmpeg-static external to the server bundle.
   serverExternalPackages: ["ffmpeg-static"],
 
